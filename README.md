@@ -4,7 +4,7 @@ A Python package for calculating the winner of a poll using rank choice voting (
 
 ## Requirements
 
-Python 3.10 or higher.
+Python 3.11 or higher.
 
 ## Install
 
