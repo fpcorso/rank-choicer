@@ -7,7 +7,7 @@ authors = [
 ]
 readme = "README.md"
 license = {text = "MIT License"}
-requires-python = ">=3.10"
+requires-python = ">=3.11"
 keywords = [ "poll", "vote", "instant-runoff", "rank choice" ]
 dependencies = [
 ]
@@ -21,11 +21,11 @@ packages = [{include = "rank_choicer", from = "src"}]
 
 
 [tool.poetry.group.dev.dependencies]
-ruff = "^0.11.0"
+ruff = "^0.17.8"
 
 
 [tool.poetry.group.test.dependencies]
-pytest = "^8.3.4"
+pytest = "^9.2.0"
 
 [tool.ruff]
 line-length = 88
